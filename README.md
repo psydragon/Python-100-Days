@@ -1041,3 +1041,25 @@ Python在以下领域都有用武之地。
 - 深度学习
     - 计算机视觉
     - 大语言模型
+
+### 番外篇
+
+#### [深度学习入门](./番外篇/深度学习入门.md)
+
+1. 张量（Tensor）基础
+2. 自动微分（Autograd）
+3. 构建神经网络（`nn.Module`）
+4. 图像分类：卷积神经网络（CNN）
+5. 序列建模：循环神经网络（RNN/LSTM）
+6. 迁移学习
+7. 模型保存与加载
+8. 实用技巧与学习路线建议
+
+#### [大语言模型应用开发](./番外篇/大语言模型应用开发.md)
+
+1. 调用 OpenAI / 兼容接口（流式输出、多轮对话）
+2. 使用 HuggingFace `transformers` 库
+3. 提示词工程（Few-shot Prompting、Chain-of-Thought）
+4. 检索增强生成（RAG）
+5. 函数调用（Function Calling）
+6. 使用 LangChain 构建 AI 应用
